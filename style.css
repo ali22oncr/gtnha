@@ -1,0 +1,73 @@
+ /* Cores do site: mude aqui e muda em tudo */
+:root {
+    --fundo: #cfe3ff;
+    --papel: #ffffff;
+    --texto: #35264f;
+    --destaque: #e8467c;
+    }
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;              /* flexbox: centraliza a carta */
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+      /* bolinhas no fundo */
+    background: radial-gradient(#fff 3px, transparent 4px) 0 0 / 34px 34px, var(--fundo);
+    color: var(--texto);
+    font-family: "Gaegu", cursive;
+    font-size: 1.35rem;
+    }
+
+main {
+    width: 100%;
+    max-width: 420px;
+    padding: 32px 24px;
+    background: var(--papel);
+    border: 3px solid var(--texto);
+    border-radius: 24px;
+    box-shadow: 8px 8px 0 var(--destaque);
+    text-align: center;
+    }
+h1 { margin: 0; font-size: 2.4rem; }
+
+.coracao {
+    font-size: 4rem;
+    animation: bater 1.2s infinite;
+    }
+
+@keyframes bater {
+    50% { transform: scale(1.18); }
+    }
+
+    /* O "botão" que abre a mensagem, sem JavaScript */
+summary {
+    display: inline-block;
+    padding: 10px 24px;
+    background: var(--destaque);
+    color: white;
+    border-radius: 99px;
+    cursor: pointer;
+    list-style: none;
+    }
+summary::-webkit-details-marker { display: none; }
+summary:hover { transform: rotate(-3deg); }
+ul { list-style: "💗 "; text-align: left; }
+.kitty {
+    display: block;
+    margin: 0 auto;
+    width: 85%;
+    max-width: 300px;
+    height: auto;
+}
+.carta {
+  text-align: left;
+  line-height: 1.5;
+}
+
+.carta p {
+  margin: 0 0 1em;
+}
